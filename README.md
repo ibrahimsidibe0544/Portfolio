@@ -1,29 +1,38 @@
-# Portfolio - Ibrahim Sidibe
+# Portfolio — Ibrahim Sidibe
 
-Bienvenue sur mon portfolio personnel de développeur web.
+Portfolio personnel présentant mon parcours de formation, mes compétences actuelles et mes moyens de contact.
 
-## À propos
+## Profil
 
-Je suis Ibrahim Sidibe, développeur web en apprentissage. 
-Je crée des projets avec HTML, CSS et JavaScript afin d'améliorer mes compétences et construire des applications modernes.
+Je suis étudiant en BTS Informatique, spécialité **Informatique Développeur d’Applications (IDA)**, au Groupe Loko. Je développe progressivement mes connaissances en développement web, programmation et bases de données.
 
-## Technologies utilisées
+## Contenu du site
+
+- Présentation personnelle
+- Compétences techniques et bureautiques, avec un niveau indiqué de façon honnête
+- Formation et expériences
+- Certifications et formations complémentaires
+- Coordonnées et lien vers mon profil GitHub
+
+## Technologies
 
 - HTML5
 - CSS3
 - JavaScript
 
-## Fonctionnalités
+## Structure
 
-- Présentation de mon profil
-- Présentation de mes compétences
-- Présentation de mes projets
-- Section contact
+- `index.html` : contenu et structure des pages
+- `style.css` : mise en forme responsive
+- `script.js` : menu mobile et année du pied de page
 
-## Objectif du projet
+## Consulter le portfolio
 
-Créer un portfolio professionnel permettant de présenter mon parcours, mes compétences et mes réalisations.
+Le site est conçu pour être publié avec GitHub Pages depuis la branche `master`.
 
-## Auteur
+## Contact
 
-Ibrahim Sidibe
+- E-mail : ibrahimsidibe0544@gmail.com
+- GitHub : https://github.com/ibrahimsidibe0544
+
+Les informations et compétences présentées reflètent mon parcours et mon niveau actuel.
